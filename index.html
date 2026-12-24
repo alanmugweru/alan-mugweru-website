@@ -1,132 +1,113 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b2c">
-  <meta name="description" content="The official profile of Alan Mugweru — chaplain, minister of God's Word, impressionist artist, author and filmmaker.">
-  <title>Alan Mugweru | Faith • Artist • Cinema</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b2c">
+<meta name="description" content="Alan Mugweru — Chaplain, Minister of God's Word, Artist, Author and Filmmaker.">
+<title>Alan Mugweru | Faith • Artist • Cinema</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.profile-layout{display:grid;grid-template-columns:minmax(180px,300px) 1fr;gap:30px;align-items:center;margin-top:25px}
+.profile-photo{width:100%;max-height:370px;object-fit:cover;border-radius:12px}
+.art-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:30px}
+.art-gallery img{width:100%;height:320px;object-fit:cover;border-radius:10px}
+.film-panel img{display:block;width:min(100%,340px);height:auto;object-fit:contain;margin:0 auto 20px}
+.book-layout{display:grid;grid-template-columns:minmax(150px,260px) 1fr;gap:30px;align-items:center}
+.book-cover{width:100%;max-width:260px;height:auto;display:block;border-radius:6px;box-shadow:0 8px 25px #0003}
+@media(max-width:600px){.profile-layout,.book-layout{grid-template-columns:1fr}.profile-photo{max-width:260px}.art-gallery{grid-template-columns:1fr}.art-gallery img{height:auto;max-height:420px}}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Alan Mugweru home">ALAN MUGWERU<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav id="mainNav" aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#faith">Faith</a>
-      <a href="#artist">Artist</a>
-      <a href="#cinema">Cinema</a>
-      <a href="#book">Writing</a>
-      <a class="nav-donate" href="#donate">Donate</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <p class="eyebrow">FAITH &nbsp;·&nbsp; ARTIST &nbsp;·&nbsp; CINEMA</p>
-        <h1>Stories shaped by <em>faith</em>, expressed through art and cinema.</h1>
-        <p class="hero-intro">Chaplain · Minister of God's Word · Impressionist Artist · Author · Filmmaker</p>
-        <a class="button button-gold" href="#about">Discover my work</a>
-      </div>
-      <div class="hero-mark" aria-hidden="true"><span>AM</span><i></i></div>
-    </section>
-
-    <section class="intro section" id="about">
-      <p class="eyebrow">A PERSONAL PROFILE</p>
-      <h2>Alan Mugweru</h2>
-      <p class="lead">A chaplain and minister of God's Word, with a passion for communicating truth and meaning through ministry, visual art, writing and film.</p>
-      <p>This space brings together the different expressions of that work: faith, creativity and storytelling.</p>
-    </section>
-
-    <section class="faith-band" id="faith">
-      <div class="section narrow">
-        <p class="eyebrow">01 / FAITH</p>
-        <h2>Ministry rooted in the Word.</h2>
-        <p>Chaplaincy and ministry are expressions of a commitment to serve, share the Word of God and make room for hope through presence and care.</p>
-      </div>
-    </section>
-
-    <section class="section" id="artist">
-      <div class="section-heading">
-        <div><p class="eyebrow">02 / ARTIST</p><h2>Art as an expression.</h2></div>
-        <p>Original acrylic paintings and visual explorations.</p>
-      </div>
-      <div class="art-note">
-        <span class="art-symbol">✳</span>
-        <div><h3>Selected acrylic works</h3><p>The paintings gallery will feature Alan's original acrylic works. Artwork photographs can be added to this section as the collection is updated.</p></div>
-      </div>
-    </section>
-
-    <section class="cinema-section section" id="cinema">
-      <div class="section-heading">
-        <div><p class="eyebrow">03 / CINEMA</p><h2>Stories worth telling.</h2></div>
-        <p>Film, storytelling and production.</p>
-      </div>
-      <div class="film-panel">
-        <img src="assets/niash-film-co.png" alt="NIASH FILM.CO — Films, Storytelling, Production">
-        <div class="film-copy">
-          <p class="eyebrow">FILM & PRODUCTION IDENTITY</p>
-          <h3>NIASH FILM.CO</h3>
-          <p>Films&nbsp; | &nbsp;Storytelling&nbsp; | &nbsp;Production</p>
-          <p class="small-note">An independent creative initiative. In cooperation with Christ Culture Network.</p>
-        </div>
-      </div>
-      <p class="muted-note">Selected films and documentary projects can be added here.</p>
-      <div class="channel-links">
-        <a href="https://youtube.com/@christculturefilms" target="_blank" rel="noopener noreferrer">Christ Culture Films <span>↗</span></a>
-        <a href="https://youtube.com/@niash38" target="_blank" rel="noopener noreferrer">Niash <span>↗</span></a>
-      </div>
-    </section>
-
-    <section class="book-section section" id="book">
-      <p class="eyebrow">04 / WRITING & PUBLICATIONS</p>
-      <div class="book-layout">
-        <div class="book-art" aria-hidden="true"><span>3|8</span><strong>SIMPLE<br>THINGS</strong><small>NIASH POETRY</small><i>MBAIRE ALAN</i></div>
-        <div>
-          <h2>Simple Things</h2>
-          <p class="lead">A poetry publication by Mbaire Alan.</p>
-          <p>Mbaire Alan is the literary name used for this publication. The professional profile is presented as Alan Mugweru.</p>
-          <p class="small-note">The original book cover can be displayed here when its image is added to the website files.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="donate-section" id="donate">
-      <div class="section donate-inner">
-        <p class="eyebrow">PARTNER THROUGH GIVING</p>
-        <h2>Make a donation.</h2>
-        <p class="donate-lead">Thank you for your generosity. Donations can be made through M-Pesa or Airtel Money using the payment details below.</p>
-        <div class="payment-grid">
-          <article class="payment-card">
-            <p class="payment-label">M-PESA & AIRTEL MONEY</p>
-            <h3>LOOP BIZ Paybill</h3>
-            <div class="detail-row"><span>Paybill number</span><strong>714888</strong><button class="copy-btn" data-copy="714888">Copy</button></div>
-            <div class="detail-row"><span>Account number</span><strong>263898</strong><button class="copy-btn" data-copy="263898">Copy</button></div>
-          </article>
-          <article class="payment-card">
-            <p class="payment-label">DIRECT M-PESA</p>
-            <h3>Send money</h3>
-            <div class="detail-row"><span>Phone number</span><strong>+254708500993</strong><button class="copy-btn" data-copy="+254708500993">Copy</button></div>
-          </article>
-        </div>
-        <p class="donate-footnote">Please confirm the recipient details on your payment screen before completing a transaction. Bank-transfer details can be added if needed.</p>
-      </div>
-    </section>
-
-    <section class="closing section">
-      <p class="eyebrow">THANK YOU FOR VISITING</p>
-      <h2>Faith. Art. Cinema.</h2>
-      <p>Every story. Every star.</p>
-    </section>
-  </main>
-
-  <footer>
-    <span>© <span id="year"></span> Alan Mugweru</span>
-    <span>Faith · Artist · Cinema</span>
-  </footer>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
+<header class="site-header">
+<a class="wordmark" href="#home" aria-label="Alan Mugweru home">ALAN MUGWERU<span>.</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+<nav id="mainNav" aria-label="Main navigation">
+<a href="#about">About</a><a href="#faith">Faith</a><a href="#artist">Artist</a><a href="#cinema">Cinema</a><a href="#book">Writing</a><a class="nav-donate" href="#donate">Donate</a>
+</nav>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<p class="eyebrow">FAITH &nbsp;·&nbsp; ARTIST &nbsp;·&nbsp; CINEMA</p>
+<h1>Stories shaped by <em>faith</em>, expressed through art and cinema.</h1>
+<p class="hero-intro">Chaplain · Minister of God's Word · Impressionist Artist · Author · Filmmaker</p>
+<a class="button button-gold" href="#about">Discover my work</a>
+</div>
+<div class="hero-mark" aria-hidden="true"><span>AM</span><i></i></div>
+</section>
+<section class="intro section" id="about">
+<p class="eyebrow">A PERSONAL PROFILE</p>
+<div class="profile-layout">
+<img class="profile-photo" src="assets/alan-mugweru-portrait.webp" alt="Alan Mugweru">
+<div><h2>Alan Mugweru</h2>
+<p class="lead">A chaplain and minister of God's Word, with a passion for communicating truth and meaning through ministry, visual art, writing and film.</p>
+<p>This space brings together the different expressions of that work: faith, creativity and storytelling.</p></div>
+</div>
+</section>
+<section class="faith-band" id="faith">
+<div class="section narrow">
+<p class="eyebrow">01 / FAITH</p><h2>Ministry rooted in the Word.</h2>
+<p>Chaplaincy and ministry are expressions of a commitment to serve, share the Word of God and make room for hope through presence and care.</p>
+</div>
+</section>
+<section class="section" id="artist">
+<div class="section-heading"><div><p class="eyebrow">02 / ARTIST</p><h2>Art as an expression.</h2></div><p>Original acrylic paintings and visual explorations.</p></div>
+<div class="art-gallery">
+<img src="assets/acrylic-portrait-painting.webp" alt="Original acrylic portrait painting by Alan Mugweru">
+<img src="assets/acrylic-sailboats-painting.webp" alt="Acrylic painting of sailboats by Alan Mugweru">
+</div>
+</section>
+<section class="cinema-section section" id="cinema">
+<div class="section-heading"><div><p class="eyebrow">03 / CINEMA</p><h2>Stories worth telling.</h2></div><p>Film, storytelling and production.</p></div>
+<div class="film-panel">
+<img src="assets/niash-film-co.webp" alt="NIASH FILM.CO — Films, Storytelling, Production">
+<div class="film-copy">
+<p class="eyebrow">FILM & PRODUCTION IDENTITY</p><h3>NIASH FILM.CO</h3>
+<p>Films&nbsp; | &nbsp;Storytelling&nbsp; | &nbsp;Production</p>
+<p class="small-note">An independent creative initiative. In cooperation with Christ Culture Network.</p>
+</div>
+</div>
+<p class="muted-note">Selected films and documentary projects can be added here.</p>
+<div class="channel-links">
+<a href="https://youtube.com/@christculturefilms" target="_blank" rel="noopener noreferrer">Christ Culture Films <span>↗</span></a>
+<a href="https://youtube.com/@niash38" target="_blank" rel="noopener noreferrer">Niash <span>↗</span></a>
+</div>
+</section>
+<section class="book-section section" id="book">
+<p class="eyebrow">04 / WRITING & PUBLICATIONS</p>
+<div class="book-layout">
+<img class="book-cover" src="assets/simple-things-book-cover.png" alt="Simple Things — NIASH Poetry, by Mbaire Alan">
+<div><h2>Simple Things</h2>
+<p class="lead">A poetry publication by Mbaire Alan.</p>
+<p>Published under the literary name Mbaire Alan. The professional profile is presented as Alan Mugweru.</p>
+</div>
+</div>
+</section>
+<section class="donate-section" id="donate">
+<div class="section donate-inner">
+<p class="eyebrow">PARTNER THROUGH GIVING</p><h2>Make a donation.</h2>
+<p class="donate-lead">Thank you for your generosity. Donations can be made through M-Pesa or Airtel Money using the payment details below.</p>
+<div class="payment-grid">
+<article class="payment-card">
+<p class="payment-label">M-PESA & AIRTEL MONEY</p><h3>LOOP BIZ Paybill</h3>
+<div class="detail-row"><span>Paybill number</span><strong>714888</strong><button class="copy-btn" data-copy="714888">Copy</button></div>
+<div class="detail-row"><span>Account number</span><strong>263898</strong><button class="copy-btn" data-copy="263898">Copy</button></div>
+</article>
+<article class="payment-card">
+<p class="payment-label">DIRECT M-PESA</p><h3>Send money</h3>
+<div class="detail-row"><span>Phone number</span><strong>+254708500993</strong><button class="copy-btn" data-copy="+254708500993">Copy</button></div>
+</article>
+</div>
+<p class="donate-footnote">Please confirm the recipient details on your payment screen before completing a transaction. Bank-transfer details can be added if needed.</p>
+</div>
+</section>
+<section class="closing section">
+<p class="eyebrow">THANK YOU FOR VISITING</p><h2>Faith. Art. Cinema.</h2><p>Every story. Every star.</p>
+</section>
+</main>
+<footer><span>© <span id="year"></span> Alan Mugweru</span><span>Faith · Artist · Cinema</span></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
 </body>
 </html>
